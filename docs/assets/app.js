@@ -53,7 +53,7 @@ if(lines){
         var pay=body.pay;var how=pay.indexOf('Cash')>-1?'Send '+money(window.__total)+' to Cash App <b>$hsw365</b>':'Send '+money(window.__total)+' by Zelle to <b>856-796-8081</b> or <b>elvintorressr@gmail.com</b>';
         var d=document.getElementById('done');d.hidden=false;d.innerHTML='<h3>Order received</h3><p>'+how+'. Put your name in the payment note. Your order ships or is delivered as soon as payment lands.</p>';
         f.style.display='none';save([]);lines.innerHTML='';
-      }).catch(function(){btn.disabled=false;btn.textContent='Place order';alert('Could not send. Email hsw365media@gmail.com with your cart.')});
+      }).catch(function(){btn.disabled=false;btn.textContent='Place order';alert('Could not send. Email info@hsw365.net with your cart.')});
     });
   });
 }
