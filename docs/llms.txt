@@ -1,7 +1,13 @@
 # HSW365
 
-> Apps, AI tools, streetwear and digital products from Army veteran, author and recording artist Elvin Torres Sr. (Hoodstar365). Brand philosophy: Turn Negative Into Positive.
+> Veteran-owned New Jersey technology company focused on custom software engineering, AI automation, digital modernization, cybersecurity and technology integration for private businesses and public-sector organizations.
 
 ## Pages
-- https://hsw365.net/
-- https://hsw365.net/shop.html
+- https://hsw365.net/ — Corporate homepage
+- https://hsw365.net/#services — Technology services
+- https://hsw365.net/#public-sector — Public-sector capabilities
+- https://hsw365.net/#platforms — Technology portfolio
+- https://hsw365.net/#contact — Project and procurement inquiries
+- https://hsw365.net/shop.html — Product store
+
+Contact: info@hsw365.net
