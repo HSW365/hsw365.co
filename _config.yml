@@ -1,0 +1,3 @@
+# The Shopify theme notes contain theme code that the Pages builder cannot read.
+exclude:
+  - "shopify-theme/**/*.md"
